@@ -5,7 +5,7 @@
 </p>
 
 <!-- Drag and drop your Minecraft character image right on this line in GitHub! -->
-<img width="250" height="12" alt="Minecraft Chibi Girl in Striped Sweater" src="https://github.com/user-attachments/assets/fd249152-d7ab-4f05-bf6f-78ee5dcb901d" />
+<img width="250" height="250" alt="Minecraft Chibi Girl in Striped Sweater" src="https://github.com/user-attachments/assets/fd249152-d7ab-4f05-bf6f-78ee5dcb901d" />
 
 
 ### About Me
