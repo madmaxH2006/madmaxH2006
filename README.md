@@ -5,8 +5,9 @@
 </p>
 
 <!-- Drag and drop your Minecraft character image right on this line in GitHub! -->
-<img width="250" height="250" alt="Minecraft Chibi Girl in Striped Sweater" src="https://github.com/user-attachments/assets/fd249152-d7ab-4f05-bf6f-78ee5dcb901d" />
-
+<p align="center">
+  <img width="878" height="236" alt="Screenshot 2026-12-30 at 11 36 44 PM" src="https://github.com/user-attachments/assets/6e5a8d83-e435-465a-b111-fe30d089e8d8" />
+</p>
 
 ### About Me
 I'm **Harini Ramkathik**, a passionate software developer and cybersecurity professional. I build clean solutions with code, analyze networks and web apps, and I'm strong at **prompt engineering** — crafting clear, structured prompts to get reliable results from AI.
