@@ -36,3 +36,10 @@ Experienced with **Kali Linux** and **Arch Linux**.
   <img src="https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
 </p>
+
+<img width="1760" height="64" alt="harini-divider" src="https://github.com/user-attachments/assets/f5384ab4-956a-44e8-9d1e-d803b7f86890" />
+
+
+<h2 align="center">
+  I'm building QUICKBIN!! Check it out: <a href="https://quickbin.ai.studio/">quickbin.ai.studio</a>
+</h2>
