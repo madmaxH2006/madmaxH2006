@@ -10,7 +10,7 @@
 </p>
 
 ### About Me
-I'm **Harini Ramkathik**, a passionate software developer and cybersecurity professional. I build clean solutions with code, analyze networks and web apps, and I'm strong at **prompt engineering** — crafting clear, structured prompts to get reliable results from AI.
+I'm **Harini Ramkathik**, a passionate software developer and cybersecurity professional. I build clean solutions with code, analyze networks and web apps, and I'm strong at **prompt engineering** — crafting clear, structured prompts to get reliable results from AI.Currently learning MERN Stack and building MERN based projects.
 
 ### Tech Stack
 <p>
