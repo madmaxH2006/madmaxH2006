@@ -43,4 +43,12 @@ Experienced with **Kali Linux** and **Arch Linux**.
 <h2 align="center">
   I'm building QUICKBIN!! Check it out: <a href="https://quickbin.ai.studio/">quickbin.ai.studio</a>
 </h2>
-### Looking for collaborators to my projects. Contact: harini2006rk@gmail.com
+
+### Always open to collaborating on interesting projects! 
+Looking for people to collaborate with on my projects, and I'm equally excited to contribute to yours.
+
+Have an idea or want to build something together?
+
+📩 Reach me at: **harini2006rk@gmail.com**
+
+
